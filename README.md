@@ -29,7 +29,14 @@ Si el repositorio se llama `TU_USUARIO.github.io`, quita `TU_REPO/` de las URLs.
 5. Selecciona la rama `main` y la carpeta `/ (root)`. Guarda.
 6. Espera 1-2 minutos. La URL aparecerá en esa misma pantalla.
 
-Con git, desde esta carpeta:
+Esta carpeta ya está inicializada como repositorio git y tiene un commit inicial. Para subirla a GitHub, desde aquí solo falta:
+
+```bash
+git remote add origin https://github.com/TU_USUARIO/TU_REPO.git
+git push -u origin main
+```
+
+Si copias los archivos a otra carpeta sin `.git`, usa el flujo completo:
 
 ```bash
 git init -b main
@@ -38,8 +45,6 @@ git commit -m "Planes de entrenamiento"
 git remote add origin https://github.com/TU_USUARIO/TU_REPO.git
 git push -u origin main
 ```
-
-Si el repo ya existe, solo faltan `git remote add` y `git push`.
 
 ## Agregar otra persona
 
